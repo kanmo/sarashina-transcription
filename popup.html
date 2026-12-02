@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><title>本文読み上げ</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <header><h1>本文読み上げ</h1><button id="options" class="link">設定</button></header>
+  <p id="status" role="status">状態を確認中</p>
+  <div class="actions">
+    <button id="start" disabled>このページの本文を読む</button>
+    <button id="pause" hidden>一時停止</button>
+    <button id="stop" hidden>停止</button>
+  </div>
+  <label class="speed">読み上げ速度 <select id="speed" disabled></select></label>
+</main><script type="module" src="popup.js"></script></html>

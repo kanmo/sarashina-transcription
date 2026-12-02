@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "116",
+  "name": "Sarashina 本文読み上げ",
+  "version": "0.1.0",
+  "description": "日本語の記事本文をSarashinaで読み上げます。",
+  "permissions": ["activeTab", "scripting", "storage", "offscreen", "webNavigation", "alarms"],
+  "host_permissions": ["https://api.sarashina.ai/*"],
+  "action": {"default_popup": "popup.html", "default_title": "本文読み上げ"},
+  "background": {"service_worker": "background.js", "type": "module"},
+  "options_ui": {"page": "options.html", "open_in_tab": true},
+  "icons": {"16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png"}
+}

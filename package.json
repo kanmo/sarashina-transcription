@@ -1,0 +1,14 @@
+{
+  "name": "sarashina-article-reader",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p . && node scripts/copy-assets.mjs",
+    "typecheck": "tsc -p . --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "version": "0.1.0",
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

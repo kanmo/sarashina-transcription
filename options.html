@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><title>本文読み上げの設定</title>
+<style>
+  body { font: 1rem/1.6 system-ui; max-width: 34rem; margin: 8vh auto; padding: 1rem; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  input[type=password] { width: 100%; box-sizing: border-box; padding: .6rem; }
+  button { padding: .4rem 1rem; }
+</style>
+<main><h1>本文読み上げの設定</h1>
+<form><fieldset disabled><label for="key">Sarashina APIキー</label>
+<input id="key" type="password" autocomplete="off" required>
+<label><input id="remember" type="checkbox"> この端末にAPIキーを保存する</label>
+<p>チェックすると、Chromeを再起動してもキーを使えます。</p>
+<button type="submit">保存</button> <button type="button" id="remove" disabled>キーを削除</button>
+</fieldset></form>
+<p id="status" role="status"></p>
+</main><script type="module" src="options.js"></script></html>
