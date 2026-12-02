@@ -1,4 +1,4 @@
-# Sarashina 本文読み上げ
+# sarashina-transcription
 
 日本語のWeb記事を、見出しと段落の順に読み上げるChrome拡張です。
 

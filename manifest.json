@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "minimum_chrome_version": "116",
-  "name": "Sarashina 本文読み上げ",
+  "name": "sarashina-transcription",
   "version": "0.1.0",
   "description": "日本語の記事本文をSarashinaで読み上げます。",
   "permissions": ["activeTab", "scripting", "storage", "offscreen", "webNavigation", "alarms"],
